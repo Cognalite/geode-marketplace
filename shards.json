@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Code Mode",
+    "description": "Code chats that delegate to Claude Code, Codex, Antigravity or pi, with git status, diffs, branches and worktrees.",
+    "repo": "https://github.com/Cognalite/geode-shard-code",
+    "author": "Cognalite",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "Learning Loop",
+    "description": "Learns from mistakes, keeps owner facts, personalizes to you and writes moderated skills.",
+    "repo": "https://github.com/Cognalite/geode-shard-learning",
+    "author": "Cognalite",
+    "license": "Apache-2.0"
+  }
+]

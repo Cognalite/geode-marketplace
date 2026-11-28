@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.deepwiki/mcp",
+  "title": "DeepWiki",
+  "description": "Read public repository documentation and answers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://deepwiki.com",
+  "icons": [
+    { "src": "https://geode.cognalite.com/marketplace/icons/deepwiki.png", "mimeType": "image/png", "sizes": ["48x48"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.deepwiki.com/mcp" }
+  ]
+}
