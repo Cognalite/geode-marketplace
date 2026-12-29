@@ -7,6 +7,7 @@ const shard = { name: 'Pins', description: 'Pin messages.', repo: 'https://githu
 test('accepts a plain listing and derives the Shard folder', () => {
   assert.deepEqual(checkShard(shard), []);
   assert.deepEqual(checkShard({ ...shard, ref: 'v1.2.0', platforms: ['linux', 'windows'], author: 'Someone' }), []);
+  assert.deepEqual(checkShard({ ...shard, repo: 'https://github.com/Cognalite/geode-shard-pins', native: true }), []);
   assert.equal(shardId('https://github.com/someone/geode-shard-Pins.git'), 'pins');
 });
 
@@ -15,6 +16,7 @@ test('refuses what Geode or the marketplace would refuse', () => {
     null, [], { ...shard, name: ' ' }, { ...shard, description: 'a\u0000b' }, { ...shard, description: 'x'.repeat(201) },
     { ...shard, repo: 'https://user:pass@github.com/a/b' }, { ...shard, repo: 'git@github.com:a/b.git' }, { ...shard, repo: 'https://github.com/a/geode-shard-web' },
     { ...shard, repo: 'https://github.com/a/My_Shard' }, { ...shard, ref: '-x' }, { ...shard, ref: 'a..b' }, { ...shard, platforms: ['amiga'] }, { ...shard, platforms: [] },
+    { ...shard, native: 'yes' }, { ...shard, native: true },
     { ...shard, trust: 'trusted' }, { ...shard, keywords: [] }, { ...shard, stars: 5 },
   ]) assert.notDeepEqual(checkShard(bad), [], JSON.stringify(bad));
 });

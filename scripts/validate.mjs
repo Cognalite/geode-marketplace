@@ -30,6 +30,10 @@ export function checkShard(entry) {
     if (!isText(ref) || ref.startsWith('-') || /[\s~^:?*\[\\]/.test(ref) || ref.includes('..') || ref.includes('@{') || ref.endsWith('/') || ref.endsWith('.')) problems.push('ref must be a valid branch, tag or commit');
   }
   if (entry.platforms !== undefined && !(Array.isArray(entry.platforms) && entry.platforms.length && entry.platforms.every(item => PLATFORMS.includes(item)))) problems.push(`platforms must list one or more of ${PLATFORMS.join(', ')}`);
+  if (entry.native !== undefined) {
+    if (typeof entry.native !== 'boolean') problems.push('native must be a boolean');
+    else if (entry.native && !/^https:\/\/github\.com\/Cognalite\//i.test(entry.repo ?? '')) problems.push('native is reserved for first-party Cognalite Shards');
+  }
   for (const field of ['trust', 'keywords', 'pin']) if (field in entry) problems.push(`${field} is not allowed: Geode ignores it and trust is the owner's choice`);
   for (const field of ['stars', 'downloads', 'installs']) if (field in entry) problems.push(`${field} is filled in by the site build; remove it`);
   return problems;

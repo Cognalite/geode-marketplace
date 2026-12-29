@@ -2,7 +2,7 @@
 
 The listings behind [geode.cognalite.com/marketplace](https://geode.cognalite.com/marketplace): Shards and MCP servers that Geode offers to install.
 
-- [`shards.json`](shards.json) is Geode's default Shard index.
+- [`shards.json`](shards.json) lists Shards for the web marketplace and Geode's Community Shard index (entries marked `"native": true` appear on the website and ship via Geode's pinned `native-shards.json`, so they are omitted from `/marketplace/shards.json`).
 - [`servers/`](servers) holds one [MCP Registry](https://github.com/modelcontextprotocol/registry) `server.json` per MCP server. The site serves them through the Registry's read API at `https://geode.cognalite.com/v0.1/servers`.
 - [`icons/`](icons) holds listing icons, published at `https://geode.cognalite.com/marketplace/icons/`.
 
