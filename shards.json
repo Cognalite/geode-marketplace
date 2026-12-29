@@ -12,5 +12,12 @@
     "repo": "https://github.com/Cognalite/geode-shard-learning",
     "author": "Cognalite",
     "license": "Apache-2.0"
+  },
+  {
+    "name": "Browser",
+    "description": "High-efficiency direct-CDP browser automation with Managed Chromium, existing-browser Attach mode, live sidebar takeover, and secret-safe saved login fill.",
+    "repo": "https://github.com/Cognalite/geode-shard-browser",
+    "author": "Cognalite",
+    "license": "Apache-2.0"
   }
 ]
