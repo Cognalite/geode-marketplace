@@ -22,5 +22,14 @@
     "author": "Cognalite",
     "license": "Apache-2.0",
     "native": true
+  },
+  {
+    "name": "Computer Use",
+    "description": "High-efficiency Windows desktop control with paired vision + cached UI Automation, unified 0..1000 coordinates, capture-excluded Stop indicator, and guarded batching.",
+    "repo": "https://github.com/Cognalite/geode-shard-computer",
+    "author": "Cognalite",
+    "license": "Apache-2.0",
+    "platforms": ["windows"],
+    "native": true
   }
 ]
