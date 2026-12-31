@@ -6,9 +6,23 @@
   "version": "1.0.0",
   "websiteUrl": "https://deepwiki.com",
   "icons": [
-    { "src": "https://geode.cognalite.com/marketplace/icons/deepwiki.png", "mimeType": "image/png", "sizes": ["128x128"] }
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/deepwiki.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.deepwiki.com/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.deepwiki.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "developer"
+    }
+  }
 }

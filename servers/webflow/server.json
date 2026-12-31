@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.webflow/mcp",
+  "title": "Webflow",
+  "description": "Manage Webflow sites, CMS collections, pages, and publishing.",
+  "version": "2.0.0",
+  "websiteUrl": "https://webflow.com",
+  "repository": {
+    "url": "https://github.com/webflow/mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/webflow.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.webflow.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "design"
+    }
+  }
+}

@@ -6,9 +6,23 @@
   "version": "1.0.1",
   "websiteUrl": "https://www.notion.com",
   "icons": [
-    { "src": "https://geode.cognalite.com/marketplace/icons/notion.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/notion.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.notion.com/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.notion.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "productivity"
+    }
+  }
 }

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.intercom/mcp",
+  "title": "Intercom",
+  "description": "Search customer support conversations, contacts, and help center articles.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.intercom.com",
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/intercom.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.intercom.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "business"
+    }
+  }
+}

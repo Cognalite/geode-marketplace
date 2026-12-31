@@ -58,6 +58,7 @@ Add `servers/<slug>/server.json`, where `<slug>` is lowercase words joined by hy
 - Remote URLs and icon URLs must use `https`.
 - Geode can install remote `streamable-http` servers over `https`, `npm` packages (run with `npx`) and `pypi` packages (run with `uvx`), all with a fixed version. Other package types and `sse` remotes are listed on the site but cannot be installed from Geode yet.
 - Declare every header and environment variable the server needs, and mark secrets with `"isSecret": true`. Never put a real key in a listing.
+- Optionally set `_meta["io.modelcontextprotocol.registry/publisher-provided"].category` to one of `search`, `developer`, `productivity`, `design`, `business`, or `automation` so Geode and the website can filter by category.
 - To ship an icon, add it to [`icons/`](icons), note its source in `icons/README.md`, and reference it as `https://geode.cognalite.com/marketplace/icons/<file>`.
 
 ## Update or remove a listing

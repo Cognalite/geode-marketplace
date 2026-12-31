@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.fireflies/fireflies",
+  "title": "Fireflies.ai",
+  "description": "Search, summarize, and act on Fireflies meeting transcripts and action items.",
+  "version": "1.2.2",
+  "websiteUrl": "https://docs.fireflies.ai/mcp-tools/overview",
+  "repository": {
+    "url": "https://github.com/firefliesai/fireflies-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/fireflies.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "420x420"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.fireflies.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "productivity"
+    }
+  }
+}

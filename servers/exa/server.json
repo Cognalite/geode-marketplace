@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.exa/exa",
+  "title": "Exa",
+  "description": "Neural web search, content fetching, code context, and company research.",
+  "version": "3.7.0",
+  "websiteUrl": "https://exa.ai",
+  "repository": {
+    "url": "https://github.com/exa-labs/exa-mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/exa.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.exa.ai/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "search"
+    }
+  }
+}

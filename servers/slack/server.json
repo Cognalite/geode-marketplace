@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.slack/mcp",
+  "title": "Slack",
+  "description": "Search Slack channels and threads, read messages, and post updates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://api.slack.com",
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/slack.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.slack.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Slack user OAuth token (xoxp-...) with MCP scopes.",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "productivity"
+    }
+  }
+}

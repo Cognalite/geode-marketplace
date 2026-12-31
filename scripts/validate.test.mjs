@@ -24,6 +24,8 @@ test('refuses what Geode or the marketplace would refuse', () => {
 test('server listings need a published schema, an https endpoint and a slug folder', () => {
   const server = { $schema: 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json', remotes: [{ type: 'streamable-http', url: 'https://example.com/mcp' }] };
   assert.deepEqual(checkServer(server, 'example'), []);
+  assert.deepEqual(checkServer({ ...server, _meta: { 'io.modelcontextprotocol.registry/publisher-provided': { category: 'search' } } }, 'example'), []);
+  assert.notDeepEqual(checkServer({ ...server, _meta: { 'io.modelcontextprotocol.registry/publisher-provided': { category: 'unknown' } } }, 'example'), []);
   assert.notDeepEqual(checkServer(server, 'Example'), []);
   assert.notDeepEqual(checkServer({ ...server, $schema: 'https://evil.example/schema.json' }, 'example'), []);
   assert.notDeepEqual(checkServer({ ...server, remotes: [{ type: 'streamable-http', url: 'http://example.com/mcp' }] }, 'example'), []);

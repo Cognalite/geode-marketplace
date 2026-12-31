@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.posthog/mcp",
+  "title": "PostHog",
+  "description": "Query product analytics, manage feature flags and experiments, and debug errors.",
+  "version": "1.0.0",
+  "websiteUrl": "https://posthog.com/docs/model-context-protocol",
+  "repository": {
+    "url": "https://github.com/PostHog/posthog",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/posthog.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/posthog-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.posthog.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "business"
+    }
+  }
+}

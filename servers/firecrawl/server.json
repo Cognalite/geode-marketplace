@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.firecrawl/firecrawl-mcp-server",
+  "title": "Firecrawl",
+  "description": "Scrape, crawl, and extract clean Markdown and structured data from websites.",
+  "version": "3.47.0",
+  "websiteUrl": "https://firecrawl.dev",
+  "repository": {
+    "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/firecrawl.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "48x48"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Firecrawl API key from firecrawl.dev/app/api-keys.",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "firecrawl-mcp",
+      "version": "3.47.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FIRECRAWL_API_KEY",
+          "description": "Firecrawl API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "search"
+    }
+  }
+}

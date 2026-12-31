@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.microsoft/microsoft-learn-mcp",
+  "title": "Microsoft Learn",
+  "description": "Search official Microsoft, Azure, TypeScript, and .NET documentation and code samples.",
+  "version": "1.0.0",
+  "websiteUrl": "https://learn.microsoft.com",
+  "repository": {
+    "url": "https://github.com/MicrosoftDocs/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/microsoft-learn.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "developer"
+    }
+  }
+}

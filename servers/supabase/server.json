@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.supabase/mcp",
+  "title": "Supabase",
+  "description": "Query Postgres databases, run migrations, and manage Supabase projects.",
+  "version": "0.23.0",
+  "websiteUrl": "https://supabase.com/mcp",
+  "repository": {
+    "url": "https://github.com/supabase/mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/supabase.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.supabase.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "developer"
+    }
+  }
+}

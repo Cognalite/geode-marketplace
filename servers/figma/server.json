@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.figma.mcp/mcp",
+  "title": "Figma",
+  "description": "Inspect Figma design files, components, variables, and code context.",
+  "version": "1.0.3",
+  "websiteUrl": "https://www.figma.com",
+  "repository": {
+    "url": "https://github.com/figma/mcp-server-guide",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/figma.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "design"
+    }
+  }
+}

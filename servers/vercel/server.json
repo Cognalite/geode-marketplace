@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vercel/vercel-mcp",
+  "title": "Vercel",
+  "description": "Inspect Vercel deployments, build logs, projects, domains, and documentation.",
+  "version": "0.0.3",
+  "websiteUrl": "https://vercel.com",
+  "repository": {
+    "url": "https://github.com/vercel/vercel-mcp-overview",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/vercel.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/vercel-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.vercel.com"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "developer"
+    }
+  }
+}

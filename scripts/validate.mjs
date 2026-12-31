@@ -1,6 +1,6 @@
 // Checks shards.json against Geode's Shard index rules and every servers/<slug>/server.json
 // against the MCP Registry schema it names. Run: npm test
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
 const control = /[\x00-\x1f\x7f]/;
@@ -8,6 +8,7 @@ const isText = value => typeof value === 'string' && value.trim() !== '' && !con
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PLATFORMS = ['linux', 'windows', 'macos'];
 const RETIRED = ['customisation', 'web'];
+export const CATEGORIES = ['search', 'developer', 'productivity', 'design', 'business', 'automation'];
 
 /** The Shard folder Geode derives from a repository URL. */
 export const shardId = repo => repo.split('/').at(-1).replace(/\.git$/i, '').replace(/^(?:geode-shard-|shard-)/i, '').toLowerCase();
@@ -47,6 +48,8 @@ export function checkServer(server, folder) {
   if (!server?.remotes?.length && !server?.packages?.length) problems.push('needs at least one remote or package');
   for (const remote of server?.remotes ?? []) if (!/^https:\/\//.test(remote.url ?? '')) problems.push(`remote ${remote.url} must use https`);
   for (const icon of server?.icons ?? []) if (!/^https:\/\//.test(icon.src ?? '')) problems.push(`icon ${icon.src} must use https`);
+  const category = server?._meta?.['io.modelcontextprotocol.registry/publisher-provided']?.category;
+  if (category !== undefined && !CATEGORIES.includes(category)) problems.push(`category must be one of ${CATEGORIES.join(', ')}`);
   return problems;
 }
 
@@ -84,6 +87,18 @@ async function main() {
     }
     const validate = validators.get(server.$schema);
     if (!validate(server)) validate.errors.forEach(error => errors.push(`${where}: ${error.instancePath || '/'} ${error.message}`));
+    for (const icon of server.icons ?? []) {
+      const prefix = 'https://geode.cognalite.com/marketplace/icons/';
+      if (typeof icon?.src === 'string' && icon.src.startsWith(prefix)) {
+        const file = icon.src.slice(prefix.length);
+        try {
+          const info = await stat(new URL(`icons/${file}`, root));
+          if (!info.isFile() || info.size > 50 * 1024) errors.push(`${where}: icon ${file} must be a file under 50 KB`);
+        } catch {
+          errors.push(`${where}: icon file icons/${file} is missing`);
+        }
+      }
+    }
     if (typeof server.name === 'string') names.push(server.name);
   }
   duplicates('servers', names);

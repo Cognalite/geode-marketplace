@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stripe/mcp",
+  "title": "Stripe",
+  "description": "Manage Stripe customers, payments, invoices, subscriptions, and products.",
+  "version": "0.2.4",
+  "websiteUrl": "https://stripe.com",
+  "repository": {
+    "url": "https://github.com/stripe/agent-toolkit",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://geode.cognalite.com/marketplace/icons/stripe.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.stripe.com"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "category": "business"
+    }
+  }
+}
